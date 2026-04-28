@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
+  
+  /* Shared Colors */
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563eb;
+  --color-primary-light: #eff6ff;
+  
+  /* Kid Colors */
+  --color-kid-primary: #F59E0B;
+  --color-kid-primary-hover: #d97706;
+  --color-kid-bg-start: #667EEA;
+  --color-kid-bg-end: #764BA2;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900 bg-slate-50 font-inter;
+  }
+}
+
+@layer components {
+  /* Parent UI Base Classes */
+  .parent-page-container {
+    @apply min-h-screen bg-slate-50 text-slate-900;
+  }
+  
+  .parent-card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+  }
+  
+  .parent-btn-primary {
+    @apply flex items-center justify-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg font-medium transition-colors hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .parent-btn-outline {
+    @apply flex items-center justify-center gap-2 px-4 py-2 border border-slate-300 text-slate-700 bg-white rounded-lg font-medium transition-colors hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .parent-input {
+    @apply w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-shadow;
+  }
+  
+  /* Kid UI Base Classes */
+  .kid-page-container {
+    @apply min-h-screen bg-gradient-to-br from-[#667EEA] to-[#764BA2] text-white font-outfit selection:bg-amber-500/30;
+  }
+  
+  .kid-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl shadow-xl overflow-hidden;
+  }
+  
+  .kid-btn-primary {
+    @apply flex items-center justify-center gap-2 px-6 py-3 bg-amber-500 text-white rounded-full font-bold text-lg shadow-lg transition-transform hover:scale-105 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100;
+  }
+  
+  .kid-btn-secondary {
+    @apply flex items-center justify-center gap-2 px-6 py-3 bg-white/20 backdrop-blur-sm text-white rounded-full font-bold border border-white/30 transition-colors hover:bg-white/30 active:bg-white/40;
+  }
+}
+
+/* Custom Scrollbar for Kid Views */
+.kid-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.kid-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1); 
+  border-radius: 4px;
+}
+.kid-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3); 
+  border-radius: 4px;
+}
+.kid-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5); 
+}

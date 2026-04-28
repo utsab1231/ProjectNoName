@@ -1,0 +1,71 @@
+# ------------------------------
+# Node / npm / monorepo
+# ------------------------------
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# ------------------------------
+# Environment / local config
+# ------------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ------------------------------
+# Expo / React Native
+# ------------------------------
+.expo/
+.expo-shared/
+**/.expo/
+**/.expo-shared/
+android/.gradle/
+android/app/build/
+ios/build/
+
+# ------------------------------
+# .NET / ASP.NET
+# ------------------------------
+bin/
+obj/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# ------------------------------
+# IDE / editor
+# ------------------------------
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# ------------------------------
+# OS junk
+# ------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+

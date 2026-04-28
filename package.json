@@ -1,0 +1,26 @@
+{
+  "name": "choremon",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:web": "npm --workspace=@choremon/web run dev",
+    "dev:mobile": "npm --workspace=@choremon/mobile run start",
+    "dev:api": "dotnet run --launch-profile https --project backend/ChoreMon.Api/ChoreMon.Api.csproj",
+    "api:codegen": "npm --workspace=@choremon/api run codegen",
+    "api:watch": "npm --workspace=@choremon/api run watch",
+    "install:all": "npm install --workspaces",
+    "build:packages": "npm --workspace=@choremon/types run build && npm --workspace=@choremon/api run build && npm --workspace=@choremon/utils run build"
+  },
+  "packageManager": "npm@11.5.1",
+  "workspaces": [
+    "frontend/apps/*",
+    "frontend/packages/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.6.0"
+  },
+  "overrides": {
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  }
+}

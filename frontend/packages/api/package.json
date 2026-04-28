@@ -1,0 +1,21 @@
+{
+  "name": "@choremon/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "codegen": "cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 orval --config orval.config.ts",
+    "watch": "cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 orval --config orval.config.ts --watch",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "@tanstack/react-query": "^5.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "orval": "^8.8.0",
+    "typescript": "^5.0.0"
+  }
+}
